@@ -1,0 +1,11 @@
+{
+  "name": "skbk-student-focus-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
